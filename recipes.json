@@ -1,5 +1,25 @@
 [
   {
+    "id": "1797821813590",
+    "name": "Garlic-herb steak marinade",
+    "category": "dinner",
+    "time": "40 min",
+    "description": "20 mins to make the marinade 20 min to cook and rest the steak per 1lb steak",
+    "ingredients": [
+      "⅓ cup olive oil",
+      "3 tbsp lemon juice",
+      "3 tbsp fresh herbs (I used parsley, rosemary and thyme), chopped",
+      "1 tsp dijon mustard",
+      "3 garlic cloves minced",
+      "2 tsp salt",
+      "1 tsp pepper"
+    ],
+    "steps": [
+      "trim fat and put it all in a airtight bag fully covered and mixed with steaks and refrigerate for at least 2 and at most 6 hours, longer more tender too long it starts to disintegrate and digest the steaks. for steaks cook 3 mins on first side in hot pan and 2.5 mins on second side for a 1 inch steak then sear edges quickly to soften up fat, rest before cutting."
+    ],
+    "favorite": false
+  },
+  {
     "id": "1794939423971",
     "name": "Honey mustard chicken marinade",
     "category": "dinner",
